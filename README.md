@@ -21,6 +21,10 @@ GitHub repository:
 https://github.com/mthanh12/G3_NguyenMinhThanh_XB-DN26-034
 ```
 
+## AWS Lambda Screenshot
+
+![AWS Lambda function connected to API Gateway](assets/aws-lambda-api-gateway.png)
+
 ## Strategy
 
 Chosen strategy: `serverless-http`.
